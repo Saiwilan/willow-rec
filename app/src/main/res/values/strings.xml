@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Willow</string>
+    <string name="library_title">Willow Recordings</string>
+    <string name="record">Record</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="stop">Stop and save</string>
+    <string name="cancel_recording">Discard</string>
+    <string name="search">Search</string>
+    <string name="settings">Settings</string>
+    <string name="delete">Delete</string>
+    <string name="rename">Rename</string>
+    <string name="retranscribe">Transcribe again</string>
+    <string name="rambeller_format">Rambeller Format</string>
+    <string name="rambeller_running">Rambeller is formatting…</string>
+    <string name="transcript_raw">Raw</string>
+    <string name="transcript_rambelled">Rambelled</string>
+    <string name="no_transcript">No transcript yet for this recording.</string>
+    <string name="mic_permission_needed">Willow needs microphone access to record and transcribe.</string>
+    <string name="whistle_unsupported">Whistle transcription needs an arm64 device. Recording still works, and audio is saved safely.</string>
+    <string name="empty_library">No recordings yet.\nTap the red button to start.</string>
+</resources>

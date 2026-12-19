@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:recognitionService="com.willow.app.assistant.WillowRecognitionService"
+    android:sessionService="com.willow.app.assistant.WillowAssistantSessionService"
+    android:settingsActivity="com.willow.app.MainActivity"
+    android:supportsAssist="true"
+    android:supportsLaunchVoiceAssistFromKeyguard="true" />
