@@ -18,21 +18,13 @@
 | :---: | :---: |
 | <img src="docs/screenshots/settings-assistant.png" width="240" alt="Power Assistant Settings" /> | <img src="docs/screenshots/settings-engine.png" width="240" alt="Voice Engine Settings" /> |
 
-### Power-Button Digital Assistant Capture
+### Live Capture
 
 Pressing and holding the power button launches Willow over whatever is currently on screen with an expanding AGSL wave-refraction blur, subtle talking aurora, live transcription, and instant controls to stop live text or detach the screen capture.
 
-| Wave Refraction Transition | Frosted Live Capture |
-| :---: | :---: |
-| <img src="docs/screenshots/assistant-wave.png" width="380" alt="Power Button Wave Refraction" /> | <img src="docs/screenshots/assistant-frosted.png" width="380" alt="Frosted Assistant Capture" /> |
-
----
-
-## Design Mockups
-
-| Navigation & Pill States | Frosted Screen Capture | Grouped List | Expressive Settings |
-| :---: | :---: | :---: | :---: |
-| <img src="docs/mockups/nav-pill-states.jpg" width="210" alt="Navigation Pill States Mockup" /> | <img src="docs/mockups/frosted-capture-mockup.jpg" width="210" alt="Frosted Capture Mockup" /> | <img src="docs/mockups/library-list-mockup.jpg" width="210" alt="Library List Mockup" /> | <img src="docs/mockups/settings-segmented-mockup.jpg" width="210" alt="Segmented Settings Mockup" /> |
+| Wave Refraction Transition | Frosted Live Capture | Frosted Screen Capture |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/assistant-wave.png" width="240" alt="Power Button Wave Refraction" /> | <img src="docs/screenshots/assistant-frosted.png" width="240" alt="Frosted Assistant Capture" /> | <img src="docs/mockups/frosted-capture-mockup.jpg" width="240" alt="Frosted Screen Capture" /> |
 
 ---
 
@@ -79,6 +71,8 @@ Pressing and holding the power button launches Willow over whatever is currently
 ---
 
 ## Building
+
+Download prebuilt `app-debug.apk` from [GitHub Releases](https://github.com/Saiwilan/willow-rec/releases/latest), or build from source.
 
 Requirements: JDK 17, Android SDK 35, NDK, and CMake 3.22.1.
 
